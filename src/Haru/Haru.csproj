@@ -17,6 +17,8 @@
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>false</Prefer32Bit>
     <DebugType>embedded</DebugType>
+    <!-- 오류 로그의 줄 번호는 남기되, 배포 exe 에 빌드한 PC 의 경로가 들어가지 않게 한다 -->
+    <PathMap>$(MSBuildProjectDirectory)=/_/</PathMap>
     <!-- Haru.exe.config 를 만들지 않아 단일 파일로 배포 -->
     <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
     <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>

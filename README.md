@@ -15,7 +15,7 @@
 
 ## 실행
 
-아래 [빌드](#빌드)로 만든 `dist/Haru.exe` 를 원하는 폴더(USB 포함)에 두고 실행한다.
+[Releases](https://github.com/rspstat/Haru/releases/latest) 에서 `Haru.exe` 를 받아 원하는 폴더(USB 포함)에 두고 실행한다. 직접 만들려면 [빌드](#빌드) 참고.
 데이터는 exe 옆 `data/` 에 저장된다. 폴더째 복사하면 그대로 옮겨진다.
 exe 폴더에 쓸 수 없으면 `%APPDATA%\Haru` 를 사용한다.
 
