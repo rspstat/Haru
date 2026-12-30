@@ -2,12 +2,20 @@
 
 바탕화면에 붙는 달력 + 날짜 메모 + 스티커 메모. 설치가 필요 없는 단일 exe.
 
+![라이트 모드: 달력과 왼쪽에 도킹된 마크다운 스티커 메모](docs/screenshots/light.png)
+
+![다크 모드](docs/screenshots/dark.png)
+
+![마크다운 입력, 날짜 메모 편집, 우클릭 메뉴, 설정 창](docs/screenshots/features.png)
+
+> 화면은 예시 데이터를 앱의 UI로 렌더링한 것이다.
+
 - 대상: Windows 10 / 11 (내장 .NET Framework 4.8)
 - 구현: C# / WPF
 
 ## 실행
 
-`dist/Haru.exe` 를 원하는 폴더(USB 포함)에 두고 실행한다.
+아래 [빌드](#빌드)로 만든 `dist/Haru.exe` 를 원하는 폴더(USB 포함)에 두고 실행한다.
 데이터는 exe 옆 `data/` 에 저장된다. 폴더째 복사하면 그대로 옮겨진다.
 exe 폴더에 쓸 수 없으면 `%APPDATA%\Haru` 를 사용한다.
 
