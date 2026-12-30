@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- Windows 10/11 에 내장된 런타임: 설치 없이 exe 하나로 실행 -->
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Haru</AssemblyName>
+    <RootNamespace>Haru</RootNamespace>
+    <Version>0.1.0</Version>
+    <Product>Haru</Product>
+    <Description>Haru - desktop calendar and sticky notes</Description>
+    <ApplicationIcon>Assets\haru.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <DebugType>embedded</DebugType>
+    <!-- Haru.exe.config 를 만들지 않아 단일 파일로 배포 -->
+    <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\haru.ico" LogicalName="haru.ico" />
+    <!-- JSON(JavaScriptSerializer). System.Web 은 XAML 컴파일러의 참조 해석에 필요 -->
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+  </ItemGroup>
+
+</Project>

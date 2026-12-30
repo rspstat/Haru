@@ -1,0 +1,35 @@
+<Window x:Class="Haru.Views.MemoEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="메모" Width="390" Height="370" MinWidth="340" MinHeight="300"
+        ShowInTaskbar="False" Icon="{x:Null}"
+        FontFamily="{StaticResource UiFont}" FontSize="12.5"
+        Background="{DynamicResource Surface}" Foreground="{DynamicResource Text}"
+        UseLayoutRounding="True" TextOptions.TextFormattingMode="Display">
+    <DockPanel Margin="16,12,16,14">
+        <StackPanel DockPanel.Dock="Top" Margin="2,0,0,10">
+            <TextBlock x:Name="DateTitle" FontSize="19" FontWeight="SemiBold" />
+            <TextBlock x:Name="DateSub" FontSize="11.5" Foreground="{DynamicResource TextMuted}" />
+        </StackPanel>
+
+        <DockPanel DockPanel.Dock="Bottom" Margin="0,12,0,0" LastChildFill="False">
+            <Button x:Name="DeleteButton" DockPanel.Dock="Left" Style="{StaticResource TextButton}" Content="삭제"
+                    Foreground="{DynamicResource Sunday}" />
+            <Button x:Name="SaveButton" DockPanel.Dock="Right" Style="{StaticResource PrimaryButton}" Content="저장"
+                    ToolTip="Ctrl+Enter" />
+            <Button x:Name="CancelButton" DockPanel.Dock="Right" Style="{StaticResource TextButton}" Content="취소"
+                    Margin="0,0,6,0" />
+        </DockPanel>
+
+        <DockPanel DockPanel.Dock="Bottom" Margin="0,10,0,0" LastChildFill="False">
+            <ContentControl x:Name="ColorHost" DockPanel.Dock="Left" VerticalAlignment="Center" Focusable="False" />
+            <CheckBox x:Name="HolidayBox" DockPanel.Dock="Right" Style="{StaticResource Switch}" Content="휴일"
+                      Margin="14,0,0,0" VerticalAlignment="Center" ToolTip="날짜를 빨간색으로 표시" />
+            <CheckBox x:Name="DDayBox" DockPanel.Dock="Right" Style="{StaticResource Switch}" Content="D-Day"
+                      VerticalAlignment="Center" />
+        </DockPanel>
+
+        <TextBox x:Name="Body" Style="{StaticResource InputBox}" AcceptsReturn="True" TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto" FontSize="13" />
+    </DockPanel>
+</Window>
