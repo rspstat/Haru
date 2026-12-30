@@ -2,9 +2,9 @@
 
 바탕화면에 붙는 달력 + 날짜 메모 + 스티커 메모. 설치가 필요 없는 단일 exe.
 
-![다크 모드(검정 배경): 달력과 왼쪽에 도킹된 마크다운 스티커 메모](docs/screenshots/dark.png)
+![라이트 모드: 달력과 왼쪽에 도킹된 마크다운 스티커 메모](docs/screenshots/light.png)
 
-![라이트 모드](docs/screenshots/light.png)
+![다크 모드](docs/screenshots/dark.png)
 
 ![마크다운 입력, 날짜 메모 편집, 우클릭 메뉴, 설정 창](docs/screenshots/features.png)
 
